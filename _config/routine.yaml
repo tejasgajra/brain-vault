@@ -1,0 +1,15 @@
+# Target routine: what you're AIMING for, not what you do today. Raise the bar as you improve.
+# The bot uses it for "Today's targets", the ping texts, and plan-vs-actual verdicts.
+# Blocks: "HH:MM-HH:MM <category id>" (ids from time-categories.md). Weekdays = Mon-Fri.
+
+weekday:
+  wake: "07:45"
+  blocks:
+    - "18:30-20:30 study"
+    - "22:30-23:30 job_apply"
+
+weekend:
+  wake: "10:30"
+  blocks:
+    - "11:30-13:00 study"
+    - "17:00-18:30 study"

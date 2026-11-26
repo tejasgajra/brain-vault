@@ -1,0 +1,27 @@
+# Progress model — the single place weights live.
+# Notes store raw facts (status, minutes watched, quiz score); the backend
+# and Obsidian views compute percentages from these weights. Never store a % in a note.
+
+quiz_pass_score: 70        # quiz component counts fully once quiz_best >= this (pass/fail)
+daily_minutes: 60        # study budget used for ETA estimates
+
+neetcode:
+  # per topic: theory = Hello Algo sections done / total
+  #            quiz   = topic quiz passed (quiz_best >= quiz_pass_score)
+  #            problems = solved weight / total weight
+  weights: { theory: 0.15, quiz: 0.15, problems: 0.70 }
+  difficulty_weight: { easy: 1, medium: 3, hard: 6 }
+  course_rollup: problem_weight   # topics weighted by their total problem weight
+
+karpathy:
+  # per lecture: watch = watched_min / duration_min, revision = revised (done/not), quiz = passed
+  weights: { watch: 0.65, revision: 0.20, quiz: 0.15 }
+  course_rollup: duration          # lectures weighted by duration_min
+
+system_design:
+  # same model for Core Technologies and Practice Questions
+  weights: { watch: 0.65, revision: 0.20, quiz: 0.15 }
+  course_rollup: duration
+  # later: an "attempted myself" share for practice questions
+
+ostep: {}                          # decide later
