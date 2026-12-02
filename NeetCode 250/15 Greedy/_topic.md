@@ -39,8 +39,15 @@ started: 2026-11-17
 ```python
 def coin_change_greedy(coins: list[int], amt: int) -> int:
 	"""Greedy coin change"""
-	n = 0
-		while amt > 0:
-		
-		
+	count = 0
+	# assuming coins is sorted
+	i = len(coins) - 1
+	while amt > 0:
+		# find the largest denomination that does not exceed the remaining amount
+		while i > 0 and coins[i] > amt:
+			i = -1
+		amt  -= coins[i]
+		count += 1
+	return count if amt == 0 else -1
 ```
+
