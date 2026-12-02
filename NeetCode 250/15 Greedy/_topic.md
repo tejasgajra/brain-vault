@@ -69,4 +69,7 @@ how to recognize the greedy-choice property. The property is simple to state, **
 	- the constraints
 	- Same as in backtracking and dynamic programming
 - **Choose a greedy strategy**
-	- 
+	- Decide how to make the greedy choice at each step
+	- Each step should reduce the size of the remaining problem until the problem is solved
+- **Prove correctness**
+	- Prove the problem has greedy properties mentioned above, may require rigorous proof
