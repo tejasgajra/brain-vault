@@ -34,3 +34,13 @@ started: 2026-11-17
 
 #### Example problem
 ![[Pasted image 20261202185304.png]]
+
+
+```python
+def coin_change_greedy(coins: list[int], amt: int) -> int:
+	"""Greedy coin change"""
+	n = 0
+	while amt > 0:
+		
+		
+```
