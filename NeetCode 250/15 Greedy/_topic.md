@@ -67,6 +67,6 @@ how to recognize the greedy-choice property. The property is simple to state, **
 	- Identify the states
 	- the objective to optimize
 	- the constraints
-	- Same 
+	- Same as in backtracking and dynamic programming
 - **Choose a greedy strategy**
-	- k
+	- 
