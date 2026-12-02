@@ -40,7 +40,7 @@ started: 2026-11-17
 def coin_change_greedy(coins: list[int], amt: int) -> int:
 	"""Greedy coin change"""
 	n = 0
-	while amt > 0:
+		while amt > 0:
 		
 		
 ```
