@@ -54,4 +54,19 @@ def coin_change_greedy(coins: list[int], amt: int) -> int:
 - Greedy algorithms are not always useful, in the above question for the denominations [1, 20, 50] and amt = 60 it fails
 
 #### Properties of Greedy
--  Greedy choice property - 
+
+- **Greedy choice property** - a locally optimal choice always leads to globally optimal solution ( how to verify, prove or deduce this?)
+- **Optimal Substructure** - an optimal solution to the original problem contains optimal solution to its subproblems
+
+how to recognize the greedy-choice property. The property is simple to state, **but for many problems it is difficult to prove**.
+
+
+#### Steps for solving a problem with a greedy algorithm
+
+- **Analyze the problem**
+	- Identify the states
+	- the objective to optimize
+	- the constraints
+	- Same 
+- **Choose a greedy strategy**
+	- k
